@@ -1,0 +1,32 @@
+war:
+  duration-hours: 24
+  attacker-points-per-kill: 250
+  defender-points-per-kill: 300
+  attacker-points-to-win: 40000
+  defender-points-to-win: 25000
+  # Does the defender take non-capital towns when winning a normal war?
+  defender-conquers: true
+  # Force PvP between warring nations even in towns without PvP
+  force-pvp: true
+
+chests:
+  restock-minutes: 10
+  # Virtual restock chest slot count (150 slots = paged inventory)
+  slots: 150
+  # true = Heal/Speed/Strength 2 cannot be brewed, TNT minecarts cannot be crafted
+  only-from-chests: false
+  # Amount per chest (150 slots)
+  amounts:
+    heal: 150
+    speed: 54
+    strength: 54
+    fireresistance: 54
+    steak: 128
+    tntminecart: 54
+    xp: 256
+    rails: 128
+    cobblestone: 128
+
+tnt-minecart:
+  # Can only be placed ABOVE this height (Y 151+), can still roll down to Y 0
+  min-y: 150

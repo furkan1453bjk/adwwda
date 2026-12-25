@@ -1,0 +1,19 @@
+name: SiegeKills
+version: 1.0.0
+main: de.siegekills.SiegeKills
+api-version: '1.21'
+depend: [Towny]
+commands:
+  siege:
+    description: Manage siege and revolt wars
+    usage: /siege <start|revolt|stop|status>
+  sw:
+    description: Show resource chests
+    usage: /sw resources
+  restockchest:
+    description: Get a restock chest
+    usage: /restockchest <heal|speed|strength|fireresistance|steak|tntminecart|xp|rails|cobblestone>
+    permission: siegekills.admin
+permissions:
+  siegekills.admin:
+    default: op
